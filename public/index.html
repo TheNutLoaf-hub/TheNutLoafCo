@@ -35,16 +35,22 @@
   </header>
 
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <picture class="hero-photo">
-        <source media="(max-width: 700px)" srcset="/assets/hero-mobile.webp">
-        <img src="/assets/hero.webp" width="1536" height="890" alt="Coconut and carrot milks, a bowl of chocolate banana oats, and banana bread" fetchpriority="high">
-      </picture>
-      <div class="hero-intro">
-        <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Goodness in every bite</p>
-        <h1 id="hero-title">Good food.<br><em>Brighter days.</em></h1>
-        <p class="hero-summary">From a creamy coconut sip to the last slice of banana bread. Find a little goodness for every part of your day.</p>
-        <a class="button button-light" href="#menu">Explore the menu <span class="button-arrow" aria-hidden="true"></span></a>
+    <section class="hero-sequence" aria-labelledby="hero-title">
+      <div class="hero">
+        <picture class="hero-photo">
+          <source media="(max-width: 700px)" srcset="/assets/hero-mobile.webp">
+          <img src="/assets/hero.webp" width="1536" height="890" alt="Coconut and carrot milks, a bowl of chocolate banana oats, and banana bread" fetchpriority="high">
+        </picture>
+        <div class="hero-intro">
+          <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Goodness in every bite</p>
+          <h1 id="hero-title">Good food.<br><em>Brighter days.</em></h1>
+          <p class="hero-summary">From a creamy coconut sip to the last slice of banana bread. Find a little goodness for every part of your day.</p>
+          <a class="button button-light" href="#menu">Explore the menu <span class="button-arrow" aria-hidden="true"></span></a>
+        </div>
+        <a class="hero-scroll" href="#menu" aria-label="Scroll to the menu">
+          <span class="hero-scroll-track" aria-hidden="true"></span>
+          Scroll to explore <span aria-hidden="true">↓</span>
+        </a>
       </div>
     </section>
 

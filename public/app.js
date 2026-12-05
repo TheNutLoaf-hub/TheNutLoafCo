@@ -165,3 +165,39 @@ basket.querySelector(".copy-button").addEventListener("click", async () => {
 });
 
 renderBasket();
+
+function setupHeroScroll() {
+  const sequence = document.querySelector(".hero-sequence");
+  const hero = sequence.querySelector(".hero");
+  const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+  let frame = 0;
+
+  function update() {
+    frame = 0;
+    const fits = motion.matches && hero.offsetHeight + 24 <= document.documentElement.clientHeight;
+    sequence.classList.toggle("hero-sequence--animated", fits);
+    if (!fits) return;
+
+    const sequenceBounds = sequence.getBoundingClientRect();
+    const heroBounds = hero.getBoundingClientRect();
+    const travel = sequenceBounds.height - heroBounds.height;
+    const distance = heroBounds.top - sequenceBounds.top;
+    const progress = Math.max(0, Math.min(1, distance / travel));
+    const ease = 1 - (1 - progress) ** 2;
+
+    hero.style.setProperty("--hero-progress", progress.toFixed(3));
+    hero.style.setProperty("--hero-motion", ease.toFixed(3));
+  }
+
+  function scheduleUpdate() {
+    if (!frame) frame = requestAnimationFrame(update);
+  }
+
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate);
+  motion.addEventListener("change", scheduleUpdate);
+  new ResizeObserver(scheduleUpdate).observe(hero);
+  update();
+}
+
+setupHeroScroll();
