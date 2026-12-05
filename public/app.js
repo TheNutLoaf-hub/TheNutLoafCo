@@ -13,9 +13,11 @@ const items = basket.querySelector(".basket-items");
 const emptyBasket = basket.querySelector(".empty-basket");
 const basketSummary = basket.querySelector(".basket-summary");
 const subtotal = basket.querySelector(".basket-total strong");
+const orderButton = basket.querySelector(".order-button");
 const copyStatus = basket.querySelector(".copy-status");
 const copyText = basket.querySelector(".basket-copy-text");
 const announcement = document.querySelector("#announcement");
+const whatsappUrl = orderButton.href;
 const storageKey = "nut-loaf-basket";
 const money = new Intl.NumberFormat("en-IN", {
   style: "currency",
@@ -84,6 +86,12 @@ function renderBasket() {
   emptyBasket.hidden = count > 0;
   basketSummary.hidden = count === 0;
   subtotal.textContent = money.format(total);
+  const message = `Hi The Nut Loaf Co.! I’d like to place an order.
+
+${basketText()}
+
+Could you confirm availability and pickup or delivery options?`;
+  orderButton.href = `${whatsappUrl}?text=${encodeURIComponent(message)}`;
   copyStatus.textContent = "";
   copyText.hidden = true;
 }
@@ -134,12 +142,16 @@ items.addEventListener("click", (event) => {
   (replacement ?? items.querySelector("button") ?? basket.querySelector(".close-button")).focus();
 });
 
-basket.querySelector(".copy-button").addEventListener("click", async () => {
+function basketText() {
   const lines = [...quantities].map(([id, quantity]) => {
     const { name, price } = products.get(id);
     return `${quantity} × ${name} — ${money.format(price * quantity)}`;
   });
-  const summary = ["The Nut Loaf Co.", ...lines, `Subtotal: ${subtotal.textContent}`].join("\n");
+  return [...lines, `Subtotal: ${subtotal.textContent}`].join("\n");
+}
+
+basket.querySelector(".copy-button").addEventListener("click", async () => {
+  const summary = `The Nut Loaf Co.\n${basketText()}`;
 
   try {
     await navigator.clipboard.writeText(summary);

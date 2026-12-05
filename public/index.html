@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f5ec">
+  <meta name="theme-color" content="#f7f3e9">
   <meta name="description" content="Explore The Nut Loaf Co. menu of coconut and carrot milks, fruit and nut oat bowls, and banana stuffed bread.">
   <meta property="og:title" content="The Nut Loaf Co. — Good food. Brighter days.">
   <meta property="og:description" content="Explore our milks, oat bowls, and banana stuffed bread.">
@@ -36,29 +36,15 @@
 
   <main id="main" class="wrap">
     <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <source media="(max-width: 700px)" srcset="/assets/hero-mobile.webp">
+        <img src="/assets/hero.webp" width="1536" height="890" alt="Coconut and carrot milks, a bowl of chocolate banana oats, and banana bread" fetchpriority="high">
+      </picture>
       <div class="hero-intro">
-        <div>
-          <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Goodness in every bite</p>
-          <h1 id="hero-title">Good food.<br><em>Brighter days.</em></h1>
-        </div>
-        <div class="hero-summary">
-          <p>From a creamy coconut sip to the last slice of banana bread. Find a little goodness for every part of your day.</p>
-          <a class="button button-primary" href="#menu">Explore the menu <span class="button-arrow" aria-hidden="true"></span></a>
-        </div>
-      </div>
-      <figure class="hero-photo">
-        <picture>
-          <source media="(max-width: 700px)" srcset="/assets/hero-mobile.webp">
-          <img src="/assets/hero.webp" width="1536" height="890" alt="Carrot and coconut milk beside an oats bowl, banana bread and fresh coconut" fetchpriority="high">
-        </picture>
-        <figcaption>
-          <span>Milks. Bowls. Bakes.</span>
-          <a href="#menu" aria-label="Scroll to the menu">↓</a>
-        </figcaption>
-      </figure>
-      <div class="hero-caption">
-        <span>THE NUT LOAF CO.</span>
-        <span>EST. 2024</span>
+        <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Goodness in every bite</p>
+        <h1 id="hero-title">Good food.<br><em>Brighter days.</em></h1>
+        <p class="hero-summary">From a creamy coconut sip to the last slice of banana bread. Find a little goodness for every part of your day.</p>
+        <a class="button button-light" href="#menu">Explore the menu <span class="button-arrow" aria-hidden="true"></span></a>
       </div>
     </section>
 
@@ -66,7 +52,8 @@
       <div class="section-heading">
         <div>
           <p class="eyebrow"><span class="seed" aria-hidden="true"></span> The menu</p>
-          <h2 id="menu-title">A little something<br><em>for every craving.</em></h2>
+          <h2 id="menu-title">Find your <em>favourite.</em></h2>
+          <p class="menu-guide">Add your favourites to the basket and order on WhatsApp.</p>
         </div>
         <div class="menu-controls" role="group" aria-label="Filter the menu">
           <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -129,7 +116,7 @@
       <img src="/assets/ritual.webp" width="480" height="480" loading="lazy" alt="A breakfast bowl and coconut milk on a linen-covered table">
       <div class="story-content">
         <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Our story</p>
-        <h2 id="story-title">Real ingredients.<br><em>Brighter days.</em></h2>
+        <h2 id="story-title">Everyday food.<br><em>Made to savour.</em></h2>
         <p>Since 2024, The Nut Loaf Co. has brought together the foods we love to reach for every day. Oats, nuts, fruits and familiar flavours find their way into our milks, bowls and bakes.</p>
         <a class="button button-light" href="#menu">Find your favourite <span class="button-arrow" aria-hidden="true"></span></a>
       </div>
@@ -148,7 +135,7 @@
       <nav aria-label="Footer navigation">
         <a href="#menu">The Menu</a>
         <a href="#story">Our Story</a>
-        <a href="#top">Back to top ↑</a>
+        <a href="https://wa.me/917058851227" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
       </nav>
     </div>
     <p class="copyright">© The Nut Loaf Co.</p>
@@ -165,9 +152,10 @@
       <ul class="basket-items"></ul>
       <div class="basket-summary" hidden>
         <div class="basket-total"><span>Subtotal</span><strong></strong></div>
-        <button class="button button-primary copy-button" type="button">Copy basket <span class="button-arrow" aria-hidden="true"></span></button>
+        <a class="button button-primary order-button" href="https://wa.me/917058851227" target="_blank" rel="noopener noreferrer">Order on WhatsApp <span class="button-arrow" aria-hidden="true"></span></a>
+        <button class="copy-button" type="button">Copy basket</button>
         <textarea class="basket-copy-text" aria-label="Basket summary" readonly hidden></textarea>
-        <p class="basket-note">Online ordering is currently unavailable.</p>
+        <p class="basket-note">WhatsApp opens with your order ready to send. We’ll confirm availability and pickup or delivery details in chat.</p>
         <p class="copy-status" role="status"></p>
       </div>
     </div>
