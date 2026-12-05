@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ec">
+  <meta name="description" content="Explore The Nut Loaf Co. menu of coconut and carrot milks, fruit and nut oat bowls, and banana stuffed bread.">
+  <meta property="og:title" content="The Nut Loaf Co. — Good food. Brighter days.">
+  <meta property="og:description" content="Explore our milks, oat bowls, and banana stuffed bread.">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/hero.webp" as="image" media="(min-width: 701px)">
+  <link rel="preload" href="/assets/hero-mobile.webp" as="image" media="(max-width: 700px)">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+  <title>The Nut Loaf Co. — Good food. Brighter days.</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap" id="top">
+    <a class="brand" href="#top" aria-label="The Nut Loaf Co. home">
+      <span class="monogram" aria-hidden="true">N</span>
+      <span class="brand-name">The Nut Loaf Co.</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#menu">The Menu</a>
+      <a href="#story">Our Story</a>
+    </nav>
+    <button class="basket-toggle" type="button" aria-haspopup="dialog" aria-controls="basket">
+      <span class="bag-icon" aria-hidden="true"></span>
+      <span>Basket</span>
+      <span class="basket-count">0</span>
+    </button>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-intro">
+        <div>
+          <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Goodness in every bite</p>
+          <h1 id="hero-title">Good food.<br><em>Brighter days.</em></h1>
+        </div>
+        <div class="hero-summary">
+          <p>From a creamy coconut sip to the last slice of banana bread. Find a little goodness for every part of your day.</p>
+          <a class="button button-primary" href="#menu">Explore the menu <span class="button-arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <picture>
+          <source media="(max-width: 700px)" srcset="/assets/hero-mobile.webp">
+          <img src="/assets/hero.webp" width="1536" height="890" alt="Carrot and coconut milk beside an oats bowl, banana bread and fresh coconut" fetchpriority="high">
+        </picture>
+        <figcaption>
+          <span>Milks. Bowls. Bakes.</span>
+          <a href="#menu" aria-label="Scroll to the menu">↓</a>
+        </figcaption>
+      </figure>
+      <div class="hero-caption">
+        <span>THE NUT LOAF CO.</span>
+        <span>EST. 2024</span>
+      </div>
+    </section>
+
+    <section class="menu section-inset" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="seed" aria-hidden="true"></span> The menu</p>
+          <h2 id="menu-title">A little something<br><em>for every craving.</em></h2>
+        </div>
+        <div class="menu-controls" role="group" aria-label="Filter the menu">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="milks" aria-pressed="false">Milks</button>
+          <button type="button" data-filter="bowls" aria-pressed="false">Bowls</button>
+          <button type="button" data-filter="bakes" aria-pressed="false">Bakes</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="products">
+        <article class="product" data-product="coconut" data-category="milks" data-price="39">
+          <img src="/assets/coconut.webp" width="480" height="480" loading="lazy" alt="A cup of coconut milk with a split coconut">
+          <div class="product-info">
+            <p class="product-category">Milks</p>
+            <h3>Coconut Milk</h3>
+            <span class="price">₹39</span>
+            <button class="add-button" type="button" data-add="coconut" aria-label="Add Coconut Milk to basket">+</button>
+          </div>
+        </article>
+        <article class="product" data-product="carrot" data-category="milks" data-price="35">
+          <img src="/assets/carrot.webp" width="480" height="480" loading="lazy" alt="A cup of orange carrot milk with whole carrots">
+          <div class="product-info">
+            <p class="product-category">Milks</p>
+            <h3>Carrot Milk</h3>
+            <span class="price">₹35</span>
+            <button class="add-button" type="button" data-add="carrot" aria-label="Add Carrot Milk to basket">+</button>
+          </div>
+        </article>
+        <article class="product" data-product="chocolate-banana" data-category="bowls" data-price="80">
+          <img src="/assets/chocolate-banana.webp" width="480" height="480" loading="lazy" alt="An oats bowl topped with banana slices, dark chocolate and almonds">
+          <div class="product-info">
+            <p class="product-category">Bowls</p>
+            <h3>Chocolate Banana Oats Bowl</h3>
+            <span class="price">₹80</span>
+            <button class="add-button" type="button" data-add="chocolate-banana" aria-label="Add Chocolate Banana Oats Bowl to basket">+</button>
+          </div>
+        </article>
+        <article class="product" data-product="fruit-nut" data-category="bowls" data-price="80">
+          <img src="/assets/fruit-nut.webp" width="480" height="480" loading="lazy" alt="An oats bowl with strawberries, blueberries and mixed nuts">
+          <div class="product-info">
+            <p class="product-category">Bowls</p>
+            <h3>Fruit &amp; Nut Oats Bowl</h3>
+            <span class="price">₹80</span>
+            <button class="add-button" type="button" data-add="fruit-nut" aria-label="Add Fruit and Nut Oats Bowl to basket">+</button>
+          </div>
+        </article>
+        <article class="product" data-product="banana-bread" data-category="bakes" data-price="80">
+          <img src="/assets/banana-bread.webp" width="480" height="480" loading="lazy" alt="Sliced golden banana bread topped with nuts">
+          <div class="product-info">
+            <p class="product-category">Bakes</p>
+            <h3>Banana Stuffed Bread</h3>
+            <span class="price">₹80</span>
+            <button class="add-button" type="button" data-add="banana-bread" aria-label="Add Banana Stuffed Bread to basket">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <img src="/assets/ritual.webp" width="480" height="480" loading="lazy" alt="A breakfast bowl and coconut milk on a linen-covered table">
+      <div class="story-content">
+        <p class="eyebrow"><span class="seed" aria-hidden="true"></span> Our story</p>
+        <h2 id="story-title">Real ingredients.<br><em>Brighter days.</em></h2>
+        <p>Since 2024, The Nut Loaf Co. has brought together the foods we love to reach for every day. Oats, nuts, fruits and familiar flavours find their way into our milks, bowls and bakes.</p>
+        <a class="button button-light" href="#menu">Find your favourite <span class="button-arrow" aria-hidden="true"></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="footer-inner">
+      <div>
+        <a class="brand" href="#top" aria-label="The Nut Loaf Co. home">
+          <span class="monogram" aria-hidden="true">N</span>
+          <span class="brand-name">The Nut Loaf Co.</span>
+        </a>
+        <p>Goodness in every bite.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="#menu">The Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+    <p class="copyright">© The Nut Loaf Co.</p>
+  </footer>
+
+  <p class="visually-hidden" id="announcement" role="status"></p>
+  <dialog id="basket" aria-labelledby="basket-title">
+    <div class="drawer">
+      <div class="drawer-heading">
+        <h2 id="basket-title">Your basket</h2>
+        <button class="close-button" type="button" aria-label="Close basket" autofocus>×</button>
+      </div>
+      <p class="empty-basket">Your basket is empty. Add a favourite from the menu to get started.</p>
+      <ul class="basket-items"></ul>
+      <div class="basket-summary" hidden>
+        <div class="basket-total"><span>Subtotal</span><strong></strong></div>
+        <button class="button button-primary copy-button" type="button">Copy basket <span class="button-arrow" aria-hidden="true"></span></button>
+        <textarea class="basket-copy-text" aria-label="Basket summary" readonly hidden></textarea>
+        <p class="basket-note">Online ordering is currently unavailable.</p>
+        <p class="copy-status" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
